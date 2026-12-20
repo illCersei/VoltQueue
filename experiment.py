@@ -1,4 +1,4 @@
-"""Повторяемая серия испытаний. Вывод — CSV в стандартный поток."""
+"""Повторяемая серия испытаний. Вывод CSV в стандартный поток."""
 import csv
 import sys
 from planner import Settings, compare, generate
