@@ -1,0 +1,7 @@
+fastapi>=0.120,<1
+uvicorn>=0.37,<1
+psycopg[binary]>=3.2.12,<4
+redis>=6,<9
+cryptography>=46
+argon2-cffi>=25
+SQLAlchemy>=2.0.44,<2.2
